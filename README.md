@@ -10,9 +10,9 @@
 
 ## Languages
 
-Portuguese (native) · English (advanced, Cambridge FCE) · German (beginner)
+Portuguese (native) · English (advanced) · German (beginner)
 
 ## Get in touch
 
-- LinkedIn: [linkedin.com/in/oliver-kuramae](https://www.linkedin.com/in/oliver-kuramae/)
+- [LinkedIn](https://www.linkedin.com/in/oliver-kuramae/)
 - Email: oliverkuramae@hotmail.com
